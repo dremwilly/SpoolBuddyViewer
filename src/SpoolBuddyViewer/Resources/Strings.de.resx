@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>SpoolBuddy Viewer</value>
+  </data>
+  <data name="OpenFile" xml:space="preserve">
+    <value>CSV öffnen...</value>
+  </data>
+  <data name="OpenFileTip" xml:space="preserve">
+    <value>SpoolBuddy-CSV-Export öffnen (Strg+O)</value>
+  </data>
+  <data name="Reload" xml:space="preserve">
+    <value>Neu laden</value>
+  </data>
+  <data name="ReloadTip" xml:space="preserve">
+    <value>Aktuelle Datei neu einlesen (F5)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Sprache:</value>
+  </data>
+  <data name="Material" xml:space="preserve">
+    <value>Material:</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>Farbe:</value>
+  </data>
+  <data name="ColorTip" xml:space="preserve">
+    <value>Teil eines Farbnamens oder Hex-Codes eingeben oder aus der Liste wählen</value>
+  </data>
+  <data name="AllMaterials" xml:space="preserve">
+    <value>(alle)</value>
+  </data>
+  <data name="ClearFilters" xml:space="preserve">
+    <value>Filter zurücksetzen</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ColBrand" xml:space="preserve">
+    <value>Marke</value>
+  </data>
+  <data name="ColMaterial" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="ColColor" xml:space="preserve">
+    <value>Farbe</value>
+  </data>
+  <data name="ColRemaining" xml:space="preserve">
+    <value>Rest (g)</value>
+  </data>
+  <data name="ColRemainingPercent" xml:space="preserve">
+    <value>Rest</value>
+  </data>
+  <data name="ColLocation" xml:space="preserve">
+    <value>Lagerort</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>Wähle ein Filament aus, um die Details zu sehen.</value>
+  </data>
+  <data name="EmptyHint" xml:space="preserve">
+    <value>Öffne einen SpoolBuddy-CSV-Export oder ziehe ihn auf dieses Fenster.</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Kein Filament passt zum aktuellen Filter.</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="FieldBrand" xml:space="preserve">
+    <value>Marke</value>
+  </data>
+  <data name="FieldMaterial" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="FieldModifiers" xml:space="preserve">
+    <value>Zusatz</value>
+  </data>
+  <data name="FieldColorName" xml:space="preserve">
+    <value>Farbe</value>
+  </data>
+  <data name="FieldColorHex" xml:space="preserve">
+    <value>Farbcode</value>
+  </data>
+  <data name="FieldDiameter" xml:space="preserve">
+    <value>Durchmesser</value>
+  </data>
+  <data name="FieldTrackingMode" xml:space="preserve">
+    <value>Erfassungsart</value>
+  </data>
+  <data name="FieldTotalWeight" xml:space="preserve">
+    <value>Gesamtgewicht</value>
+  </data>
+  <data name="FieldRemainingWeight" xml:space="preserve">
+    <value>Restgewicht</value>
+  </data>
+  <data name="FieldUsedWeight" xml:space="preserve">
+    <value>Verbraucht</value>
+  </data>
+  <data name="FieldRemainingPercent" xml:space="preserve">
+    <value>Rest</value>
+  </data>
+  <data name="FieldSpoolCount" xml:space="preserve">
+    <value>Spulen</value>
+  </data>
+  <data name="FieldActiveSpoolCount" xml:space="preserve">
+    <value>Aktive Spulen</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Artikelnummer</value>
+  </data>
+  <data name="FieldStorageLocation" xml:space="preserve">
+    <value>Lagerort</value>
+  </data>
+  <data name="FieldFavorite" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="FieldNotes" xml:space="preserve">
+    <value>Notizen</value>
+  </data>
+  <data name="FieldCreatedAt" xml:space="preserve">
+    <value>Erstellt</value>
+  </data>
+  <data name="FieldUpdatedAt" xml:space="preserve">
+    <value>Geändert</value>
+  </data>
+  <data name="FieldId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="SectionGeneral" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="SectionAmount" xml:space="preserve">
+    <value>Menge</value>
+  </data>
+  <data name="SectionMore" xml:space="preserve">
+    <value>Weiteres</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nein</value>
+  </data>
+  <data name="StatusNoData" xml:space="preserve">
+    <value>Keine Datei geladen</value>
+  </data>
+  <data name="StatusCount" xml:space="preserve">
+    <value>{0} von {1} Filamenten</value>
+  </data>
+  <data name="LoadErrorTitle" xml:space="preserve">
+    <value>Datei konnte nicht geöffnet werden</value>
+  </data>
+  <data name="LoadErrorMessage" xml:space="preserve">
+    <value>Die Datei
+{0}
+konnte nicht gelesen werden:
+
+{1}</value>
+  </data>
+  <data name="OpenDialogTitle" xml:space="preserve">
+    <value>SpoolBuddy-Export öffnen</value>
+  </data>
+  <data name="OpenDialogFilter" xml:space="preserve">
+    <value>CSV-Dateien (*.csv)|*.csv|Alle Dateien (*.*)|*.*</value>
+  </data>
+  <data name="MenuFile" xml:space="preserve">
+    <value>_Datei</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>CSV _öffnen...</value>
+  </data>
+  <data name="MenuReload" xml:space="preserve">
+    <value>_Neu laden</value>
+  </data>
+  <data name="MenuExit" xml:space="preserve">
+    <value>_Beenden</value>
+  </data>
+  <data name="MenuHelp" xml:space="preserve">
+    <value>_Hilfe</value>
+  </data>
+  <data name="MenuAbout" xml:space="preserve">
+    <value>_Über SpoolBuddy Viewer...</value>
+  </data>
+  <data name="AboutTitle" xml:space="preserve">
+    <value>Über SpoolBuddy Viewer</value>
+  </data>
+  <data name="AboutSubtitle" xml:space="preserve">
+    <value>Windows-Viewer für SpoolBuddy-CSV-Exporte</value>
+  </data>
+  <data name="AboutVersion" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="AboutText" xml:space="preserve">
+    <value>Zeigt und durchsucht die Filamentdaten, die aus der iOS-App SpoolBuddy exportiert wurden. Der Viewer liest die Exportdatei nur und verändert sie nie.
+
+Dies ist ein unabhängiges Tool und gehört nicht zu SpoolBuddy.</value>
+  </data>
+  <data name="AboutLinkLabel" xml:space="preserve">
+    <value>SpoolBuddy-App:</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+</root>
