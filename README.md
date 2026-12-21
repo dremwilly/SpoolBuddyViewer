@@ -52,6 +52,14 @@ In der Symbolleiste von Visual Studio neben „Debug/Release“ die Plattform **
 - Detailansicht mit allen Feldern des Exports; Werte lassen sich in der Tabelle markieren und kopieren
 - **F5** liest die aktuelle Datei neu ein
 
+<p align="center">
+  <img src="Assets/ScreenMain-DE.png" alt="Hauptbildschirm" width="70%">
+</p>
+<p align="center">
+  <img src="Assets/ScreenPrintPreview-DE.png" alt="Druck Vorschau" width="70%">
+</p>
+
+
 ## Projektaufbau
 
 Alle Pfade relativ zu `src\`.
@@ -140,6 +148,13 @@ In the Visual Studio toolbar, next to "Debug/Release", choose the platform **x64
 - Filter by **material** (drop-down list) and **color** (part of the color name or hex code, or pick from the list)
 - Detail view with all fields of the export; values in the table can be selected and copied
 - **F5** reloads the current file
+
+<p align="center">
+  <img src="Assets/ScreenMain-ENG.png" alt="Main Screen" width="70%">
+</p>
+<p align="center">
+  <img src="Assets/ScreenPrintPreview-ENG.png" alt="Print Preview" width="70%">
+</p>
 
 ## Project structure
 
