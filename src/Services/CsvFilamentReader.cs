@@ -30,9 +30,9 @@ public static class CsvFilamentReader
             .GroupBy(h => h.name, StringComparer.OrdinalIgnoreCase)
             .ToDictionary(g => g.Key, g => g.First().index, StringComparer.OrdinalIgnoreCase);
 
-        if (!header.ContainsKey("Name") || !header.ContainsKey("Polymer"))
+        if (!header.ContainsKey("Name") || !header.ContainsKey("Polymer") || !header.ContainsKey("Color Name") || !header.ContainsKey("Brand"))
         {
-            throw new InvalidDataException("This does not look like a SpoolBuddy export (columns \"Name\" and \"Polymer\" are missing).");
+            throw new InvalidDataException("This does not look like a SpoolBuddy export! (columns like \"Name\" or \"Polymer\" or \"Brand\" or \"Color Name\"are missing).");
         }
 
         var result = new List<Filament>();

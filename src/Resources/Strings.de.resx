@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle" xml:space="preserve">
+    <value>SpoolBuddy Viewer</value>
+  </data>
+  <data name="OpenFile" xml:space="preserve">
+    <value>CSV öffnen...</value>
+  </data>
+  <data name="OpenFileTip" xml:space="preserve">
+    <value>SpoolBuddy-CSV-Export öffnen (Strg+O)</value>
+  </data>
+  <data name="Reload" xml:space="preserve">
+    <value>Neu laden</value>
+  </data>
+  <data name="ReloadTip" xml:space="preserve">
+    <value>Aktuelle Datei neu einlesen (F5)</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Sprache:</value>
+  </data>
+  <data name="Material" xml:space="preserve">
+    <value>Material:</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>Farbe:</value>
+  </data>
+  <data name="ColorTip" xml:space="preserve">
+    <value>Teil eines Farbnamens oder Hex-Codes eingeben oder aus der Liste wählen</value>
+  </data>
+  <data name="AllMaterials" xml:space="preserve">
+    <value>(alle)</value>
+  </data>
+  <data name="ClearFilters" xml:space="preserve">
+    <value>Filter zurücksetzen</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ColBrand" xml:space="preserve">
+    <value>Marke</value>
+  </data>
+  <data name="ColMaterial" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="ColColor" xml:space="preserve">
+    <value>Farbe</value>
+  </data>
+  <data name="ColRemaining" xml:space="preserve">
+    <value>Rest (g)</value>
+  </data>
+  <data name="ColRemainingPercent" xml:space="preserve">
+    <value>Rest</value>
+  </data>
+  <data name="ColLocation" xml:space="preserve">
+    <value>Lagerort</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>Wähle ein Filament aus, um die Details zu sehen.</value>
+  </data>
+  <data name="EmptyHint" xml:space="preserve">
+    <value>Öffne einen SpoolBuddy-CSV-Export oder ziehe ihn auf dieses Fenster.</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Kein Filament passt zum aktuellen Filter.</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="FieldBrand" xml:space="preserve">
+    <value>Marke</value>
+  </data>
+  <data name="FieldMaterial" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="FieldModifiers" xml:space="preserve">
+    <value>Zusatz</value>
+  </data>
+  <data name="FieldColorName" xml:space="preserve">
+    <value>Farbe</value>
+  </data>
+  <data name="FieldColorHex" xml:space="preserve">
+    <value>Farbcode</value>
+  </data>
+  <data name="FieldDiameter" xml:space="preserve">
+    <value>Durchmesser</value>
+  </data>
+  <data name="FieldTrackingMode" xml:space="preserve">
+    <value>Erfassungsart</value>
+  </data>
+  <data name="FieldTotalWeight" xml:space="preserve">
+    <value>Gesamtgewicht</value>
+  </data>
+  <data name="FieldRemainingWeight" xml:space="preserve">
+    <value>Restgewicht</value>
+  </data>
+  <data name="FieldUsedWeight" xml:space="preserve">
+    <value>Verbraucht</value>
+  </data>
+  <data name="FieldRemainingPercent" xml:space="preserve">
+    <value>Rest</value>
+  </data>
+  <data name="FieldSpoolCount" xml:space="preserve">
+    <value>Spulen</value>
+  </data>
+  <data name="FieldActiveSpoolCount" xml:space="preserve">
+    <value>Aktive Spulen</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Artikelnummer</value>
+  </data>
+  <data name="FieldStorageLocation" xml:space="preserve">
+    <value>Lagerort</value>
+  </data>
+  <data name="FieldFavorite" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="FieldNotes" xml:space="preserve">
+    <value>Notizen</value>
+  </data>
+  <data name="FieldCreatedAt" xml:space="preserve">
+    <value>Erstellt</value>
+  </data>
+  <data name="FieldUpdatedAt" xml:space="preserve">
+    <value>Geändert</value>
+  </data>
+  <data name="FieldId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="SectionGeneral" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="SectionAmount" xml:space="preserve">
+    <value>Menge</value>
+  </data>
+  <data name="SectionMore" xml:space="preserve">
+    <value>Weiteres</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nein</value>
+  </data>
+  <data name="StatusNoData" xml:space="preserve">
+    <value>Keine Datei geladen</value>
+  </data>
+  <data name="StatusCount" xml:space="preserve">
+    <value>{0} von {1} Filamenten</value>
+  </data>
+  <data name="LoadErrorTitle" xml:space="preserve">
+    <value>Datei konnte nicht geöffnet werden</value>
+  </data>
+  <data name="LoadErrorMessage" xml:space="preserve">
+    <value>Die Datei
+{0}
+konnte nicht gelesen werden:
+
+{1}</value>
+  </data>
+  <data name="OpenDialogTitle" xml:space="preserve">
+    <value>SpoolBuddy-Export öffnen</value>
+  </data>
+  <data name="OpenDialogFilter" xml:space="preserve">
+    <value>CSV-Dateien (*.csv)|*.csv|Alle Dateien (*.*)|*.*</value>
+  </data>
+  <data name="MenuFile" xml:space="preserve">
+    <value>_Datei</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>CSV _öffnen...</value>
+  </data>
+  <data name="MenuReload" xml:space="preserve">
+    <value>_Neu laden</value>
+  </data>
+  <data name="MenuExit" xml:space="preserve">
+    <value>_Beenden</value>
+  </data>
+  <data name="MenuHelp" xml:space="preserve">
+    <value>_Hilfe</value>
+  </data>
+  <data name="MenuAbout" xml:space="preserve">
+    <value>_Über SpoolBuddy Viewer...</value>
+  </data>
+  <data name="AboutTitle" xml:space="preserve">
+    <value>Über SpoolBuddy Viewer</value>
+  </data>
+  <data name="AboutSubtitle" xml:space="preserve">
+    <value>Windows-Viewer für SpoolBuddy-CSV-Exporte</value>
+  </data>
+  <data name="AboutVersion" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="AboutText1" xml:space="preserve">
+    <value>Einfacher Viewer für die Filamentdaten, welche aus der iOS-App SpoolBuddy exportiert wurden. Der Viewer liest die Exportdatei nur ein. Ein Ändern ist nicht möglich.
+
+Sie können auch Ihre eigenen Excel-Daten im CSV-Format exportieren und dabei das Spool-Buddy-Format verwenden, um dieses Tool als „Endbenutzer“-Ansicht für Ihren Excel-Filamentbestand zu nutzen.</value>
+  </data>
+  <data name="AboutLinkLabel" xml:space="preserve">
+    <value>Link zur SpoolBuddy-App:</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="AboutAuthor" xml:space="preserve">
+    <value>Author: Dremwilly</value>
+  </data>
+  <data name="MenuPrint" xml:space="preserve">
+    <value>Liste _drucken...</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>Drucken</value>
+  </data>
+  <data name="PrintTip" xml:space="preserve">
+    <value>Angezeigte Filamente drucken, mit aktuellem Filter und aktueller Sortierung (Strg+P)</value>
+  </data>
+  <data name="PrintTitle" xml:space="preserve">
+    <value>SpoolBuddy Filamentliste</value>
+  </data>
+  <data name="PrintJobName" xml:space="preserve">
+    <value>SpoolBuddy Filamentliste</value>
+  </data>
+  <data name="PrintFile" xml:space="preserve">
+    <value>Datei: {0}</value>
+  </data>
+  <data name="PrintFilter" xml:space="preserve">
+    <value>Filter: {0}</value>
+  </data>
+  <data name="PrintNoFilter" xml:space="preserve">
+    <value>keiner</value>
+  </data>
+  <data name="PrintSortedBy" xml:space="preserve">
+    <value>Sortiert nach: {0}</value>
+  </data>
+  <data name="PrintAscending" xml:space="preserve">
+    <value>aufsteigend</value>
+  </data>
+  <data name="PrintDescending" xml:space="preserve">
+    <value>absteigend</value>
+  </data>
+  <data name="PrintDate" xml:space="preserve">
+    <value>Gedruckt: {0}</value>
+  </data>
+  <data name="PrintPage" xml:space="preserve">
+    <value>Seite {0} von {1}</value>
+  </data>
+  <data name="PrintErrorTitle" xml:space="preserve">
+    <value>Druckfehler</value>
+  </data>
+  <data name="PrintErrorMessage" xml:space="preserve">
+    <value>Die Liste konnte nicht gedruckt werden:
+
+{0}</value>
+  </data>
+  <data name="MenuPrintPreview" xml:space="preserve">
+    <value>Druck_vorschau...</value>
+  </data>
+  <data name="PrintPreview" xml:space="preserve">
+    <value>Druck Vorschau</value>
+  </data>
+  <data name="PrintPreviewTip" xml:space="preserve">
+    <value>Zeigt, wie die gedruckte Liste aussieht</value>
+  </data>
+  <data name="PrintPreviewTitle" xml:space="preserve">
+    <value>Druckvorschau - SpoolBuddy Viewer</value>
+  </data>
+  <data name="AboutText2" xml:space="preserve">
+    <value>Dies ist ein unabhängiges Tool und gehört nicht zu SpoolBuddy.</value>
+  </data>
+</root>

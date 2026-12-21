@@ -9,6 +9,12 @@
         WindowStartupLocation="CenterScreen"
         AllowDrop="True" DragOver="OnDragOver" Drop="OnDrop">
 
+    <Window.CommandBindings>
+        <!-- Ctrl+P is the built-in gesture of ApplicationCommands.Print. -->
+        <CommandBinding Command="ApplicationCommands.Print" Executed="OnPrint" CanExecute="OnCanPrint" />
+        <CommandBinding Command="ApplicationCommands.PrintPreview" Executed="OnPrintPreview" CanExecute="OnCanPrint" />
+    </Window.CommandBindings>
+
     <Window.InputBindings>
         <KeyBinding Key="O" Modifiers="Control" Command="{Binding OpenCommand}" />
         <KeyBinding Key="F5" Command="{Binding ReloadCommand}" />
@@ -56,6 +62,9 @@
                 <MenuItem Header="{loc:Loc MenuOpen}" Command="{Binding OpenCommand}" InputGestureText="Ctrl+O" />
                 <MenuItem Header="{loc:Loc MenuReload}" Command="{Binding ReloadCommand}" InputGestureText="F5" />
                 <Separator />
+                <MenuItem Header="{loc:Loc MenuPrintPreview}" Command="ApplicationCommands.PrintPreview" InputGestureText="" />
+                <MenuItem Header="{loc:Loc MenuPrint}" Command="ApplicationCommands.Print" InputGestureText="Ctrl+P" />
+                <Separator />
                 <MenuItem Header="{loc:Loc MenuExit}" Click="OnExit" />
             </MenuItem>
             <MenuItem Header="{loc:Loc MenuHelp}">
@@ -70,6 +79,10 @@
                         Content="{loc:Loc OpenFile}" />
                 <Button Command="{Binding ReloadCommand}" ToolTip="{loc:Loc ReloadTip}" Padding="10,3" Margin="6,0,0,0"
                         Content="{loc:Loc Reload}" />
+                <Button Command="ApplicationCommands.PrintPreview" ToolTip="{loc:Loc PrintPreviewTip}" Padding="10,3" Margin="6,0,0,0"
+                        Content="{loc:Loc PrintPreview}" />
+                <Button Command="ApplicationCommands.Print" ToolTip="{loc:Loc PrintTip}" Padding="10,3" Margin="6,0,0,0"
+                        Content="{loc:Loc Print}" />
                 <TextBlock Text="{Binding CurrentFile}" VerticalAlignment="Center" Margin="12,0,0,0"
                            Foreground="#666" TextTrimming="CharacterEllipsis" MaxWidth="600" />
 
@@ -116,7 +129,7 @@
                       HeadersVisibility="Column" GridLinesVisibility="Horizontal"
                       HorizontalGridLinesBrush="#EEE" BorderThickness="0" RowHeight="28">
                 <DataGrid.Columns>
-                    <DataGridTemplateColumn Width="36" CanUserSort="False">
+                    <DataGridTemplateColumn Width="36" CanUserSort="False" SortMemberPath="ColorHex">
                         <DataGridTemplateColumn.CellTemplate>
                             <DataTemplate>
                                 <Border Style="{StaticResource ColorSwatch}" Width="20" Height="20"
@@ -125,11 +138,11 @@
                             </DataTemplate>
                         </DataGridTemplateColumn.CellTemplate>
                     </DataGridTemplateColumn>
-                    <DataGridTextColumn Header="{loc:Loc ColName}" Binding="{Binding Name}" Width="2*" />
+                    <DataGridTextColumn Header="{loc:Loc ColName}" Binding="{Binding Name}" SortMemberPath="Name" Width="2*" />
                     <DataGridTextColumn Header="{loc:Loc ColMaterial}" Binding="{Binding MaterialDisplay}" Width="*" SortMemberPath="Polymer" />
-                    <DataGridTextColumn Header="{loc:Loc ColColor}" Binding="{Binding ColorName}" Width="*" />
-                    <DataGridTextColumn Header="{loc:Loc ColBrand}" Binding="{Binding Brand}" Width="*" />
-                    <DataGridTextColumn Header="{loc:Loc ColRemaining}" Binding="{Binding RemainingWeightG, StringFormat={}{0:0.#}}" Width="Auto">
+                    <DataGridTextColumn Header="{loc:Loc ColColor}" Binding="{Binding ColorName}" SortMemberPath="ColorName" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc ColBrand}" Binding="{Binding Brand}" SortMemberPath="Brand" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc ColRemaining}" Binding="{Binding RemainingWeightG, StringFormat={}{0:0.#}}" SortMemberPath="RemainingWeightG" Width="Auto">
                         <DataGridTextColumn.ElementStyle>
                             <Style TargetType="TextBlock">
                                 <Setter Property="HorizontalAlignment" Value="Right" />
@@ -148,7 +161,7 @@
                             </DataTemplate>
                         </DataGridTemplateColumn.CellTemplate>
                     </DataGridTemplateColumn>
-                    <DataGridTextColumn Header="{loc:Loc ColLocation}" Binding="{Binding StorageLocation}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc ColLocation}" Binding="{Binding StorageLocation}" SortMemberPath="StorageLocation" Width="*" />
                 </DataGrid.Columns>
             </DataGrid>
 

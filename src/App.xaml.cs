@@ -7,6 +7,15 @@ namespace SpoolBuddyViewer;
 
 public partial class App : Application
 {
+    protected override void OnExit(ExitEventArgs e)
+    {
+        base.OnExit(e);
+
+        // The Windows print dialog leaves a foreground thread behind, which would keep the process
+        // running invisibly after the last window is closed. End the process explicitly.
+        Environment.Exit(e.ApplicationExitCode);
+    }
+
     private void OnStartup(object sender, StartupEventArgs e)
     {
         var settings = SettingsService.Load();

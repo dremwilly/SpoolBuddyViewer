@@ -142,6 +142,25 @@ public sealed class MainViewModel : ObservableObject
 
     public bool IsFiltered => _selectedMaterial.Value is not null || !string.IsNullOrWhiteSpace(_colorFilter);
 
+    /// <summary>Active filters as one line, e.g. "Material: PLA · Color: red" (used for printing).</summary>
+    public string FilterSummary
+    {
+        get
+        {
+            var t = TranslationSource.Instance;
+            var parts = new List<string>();
+            if (_selectedMaterial.Value is { } material)
+            {
+                parts.Add($"{t["Material"]} {material}");
+            }
+            if (!string.IsNullOrWhiteSpace(_colorFilter))
+            {
+                parts.Add($"{t["Color"]} {_colorFilter.Trim()}");
+            }
+            return parts.Count == 0 ? t["PrintNoFilter"] : string.Join("  ·  ", parts);
+        }
+    }
+
     public string StatusText => Filaments.Count == 0
         ? TranslationSource.Instance["StatusNoData"]
         : TranslationSource.Instance.Format("StatusCount", FilteredFilaments.Cast<object>().Count(), Filaments.Count);

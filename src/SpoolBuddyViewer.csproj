@@ -1,0 +1,103 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>True</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>SpoolBuddyViewer</RootNamespace>
+    <AssemblyName>SpoolBuddyViewer</AssemblyName>
+    <AssemblyTitle>SpoolBuddy Viewer</AssemblyTitle>
+    <Product>SpoolBuddy Viewer</Product>
+    <Version>1.2.0</Version>
+    <!-- English is the built-in (neutral) language; other languages live in satellite assemblies. -->
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <NeutralLanguage>en</NeutralLanguage>
+    <SatelliteResourceLanguages>en;de</SatelliteResourceLanguages>
+    <!-- Allows building on non-Windows machines (CI); has no effect inside Visual Studio on Windows. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <UseWindowsForms>False</UseWindowsForms>
+    <Title>Spool Buddy Viewer</Title>
+    <!-- Target architectures: pick "x64" or "ARM64" in the Visual Studio platform dropdown. -->
+    <Platforms>AnyCPU;x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <!-- Build the German satellite DLL with the compiler instead of AL.exe. -->
+    <GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Dremwilly - 2026</Copyright>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/dremwilly/SpoolBuddyViewer</RepositoryUrl>
+    <Company></Company>
+  </PropertyGroup>
+
+  <!-- Building for x64 / ARM64 produces an EXE for exactly that architecture. -->
+  <PropertyGroup Condition="'$(Platform)'=='x64' And '$(RuntimeIdentifier)'==''">
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Platform)'=='ARM64' And '$(RuntimeIdentifier)'==''">
+    <RuntimeIdentifier>win-arm64</RuntimeIdentifier>
+  </PropertyGroup>
+
+  <!-- The runtime decides the CPU, whichever platform is selected in the toolbar. -->
+  <PropertyGroup Condition="'$(RuntimeIdentifier)'=='win-x64'">
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(RuntimeIdentifier)'=='win-arm64'">
+    <PlatformTarget>ARM64</PlatformTarget>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)'=='Debug'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)'=='Release'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app.ico" />
+    <Resource Include="Assets\app.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <!-- After publishing a single EXE, add the architecture to its name:
+       SpoolBuddyViewer_x64.exe / SpoolBuddyViewer_ARM64.exe -->
+  <Target Name="RenamePublishedExe" AfterTargets="Publish" Condition="'$(PublishSingleFile)'=='true'">
+    <PropertyGroup>
+      <_ArchSuffix Condition="'$(RuntimeIdentifier)'=='win-x64'">x64</_ArchSuffix>
+      <_ArchSuffix Condition="'$(RuntimeIdentifier)'=='win-arm64'">ARM64</_ArchSuffix>
+      <_PublishedExe>$(PublishDir)$(AssemblyName).exe</_PublishedExe>
+      <_RenamedExe>$(PublishDir)$(AssemblyName)_$(_ArchSuffix).exe</_RenamedExe>
+    </PropertyGroup>
+    <Copy Condition="'$(_ArchSuffix)'!='' And Exists('$(_PublishedExe)')" SourceFiles="$(_PublishedExe)" DestinationFiles="$(_RenamedExe)" />
+    <Delete Condition="'$(_ArchSuffix)'!='' And Exists('$(_RenamedExe)')" Files="$(_PublishedExe)" />
+    <Message Importance="high" Condition="'$(_ArchSuffix)'!=''" Text="SpoolBuddyViewer -&gt; $(_RenamedExe)" />
+  </Target>
+
+</Project>
