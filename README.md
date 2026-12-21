@@ -199,3 +199,5 @@ If a text is missing in a translation, the English one is used automatically.
 ---
 
 [↑ Nach oben / Back to top](#spoolbuddy-viewer)
+
+![GitHub all releases](https://shields.io:/github/downloads/Dremwilly/SpoolBuddyViewer/total)
