@@ -7,6 +7,7 @@
 # Deutsch
 
 Windows-Viewer (WPF, .NET 10) für die CSV-Exporte der [MacOS & iOS SpoolBuddy APP](https://spoolbuddy.app/)
+
 Rein lesend, die CSV wird nie verändert. 
 
 Vielen Dank an **Sallar** für die tolle und nützliche App.
