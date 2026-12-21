@@ -108,6 +108,7 @@ Fehlt ein Text in einer Übersetzung, wird automatisch der englische verwendet.
 # English
 
 Windows viewer (WPF, .NET 10) for the CSV exports of the [macOS & iOS SpoolBuddy app](https://spoolbuddy.app/).
+
 Read-only: the CSV file is never changed.
 
 Many thanks to **Sallar** for this great and useful app.
