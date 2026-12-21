@@ -23,7 +23,9 @@ Die zuletzt geöffnete Datei und die gewählte Sprache werden in
 `%AppData%\SpoolBuddyViewer\settings.json` gespeichert und beim nächsten Start wieder geladen.
 Eine Datei kann auch als Programmargument übergeben werden (z. B. „Öffnen mit…“).
 
-## Einzelne EXE erstellen (zum einfachen Weitergeben, ohne das dutzende von einzelnen Dateien übergeben werden müssen)
+## Ein einzelne EXE erstellen
+zum einfachen Weitergeben, ohne das dutzende von einzelnen Dateien übergeben werden müssen.
+Vorcompilierte Versionen für x64 und AMD64 liegen im Ordner [publish](/publish). Ebenso Beispieldateien zum testen der Software.
 
 Rechtsklick auf das Projekt **SpoolBuddyViewer** → **Veröffentlichen…** → Profil wählen → **Veröffentlichen**.
 
@@ -34,6 +36,7 @@ Rechtsklick auf das Projekt **SpoolBuddyViewer** → **Veröffentlichen…** →
 
 Die EXE (ca. 60 MB) läuft ohne installiertes .NET und braucht keine weiteren Dateien. Die .NET-Laufzeit, die WPF-DLLs und die
 Übersetzungen stecken alle in der EXE.
+
 
 Kommandozeile alternativ: `dotnet publish src -p:PublishProfile=SingleExe` (bzw. `SingleExe_ARM64`)
 
@@ -120,7 +123,9 @@ The last opened file and the selected language are saved in
 `%AppData%\SpoolBuddyViewer\settings.json` and restored on the next start.
 A file can also be passed as a program argument (e.g. "Open with…").
 
-## Creating a single EXE (easy to pass on, without dozens of separate files)
+## Creating a single EXE
+Eeasy to pass on, without dozens of separate files.
+Pre-compiles Versions for x64 and AMD64 could be found in the folder [publish](/publish). Also sample Files are available there.
 
 Right-click the **SpoolBuddyViewer** project → **Publish…** → choose a profile → **Publish**.
 
