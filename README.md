@@ -103,7 +103,7 @@ Fehlt ein Text in einer Übersetzung, wird automatisch der englische verwendet.
 
 ---
 
-[↑ Nach oben / Back to top](#spoolbuddy-viewer)
+[↑ Nach oben / Back to top](#spoolbuddy-viewer-v20)
 
 <a id="english"></a>
 
@@ -202,7 +202,7 @@ If a text is missing in a translation, the English one is used automatically.
 
 ---
 
-[↑ Nach oben / Back to top](#spoolbuddy-viewer)
+[↑ Nach oben / Back to top](#spoolbuddy-viewer-v20)
 
 [Buy me a coffee](https://buymeacoffee.com/Dremwilly)
 
