@@ -56,7 +56,6 @@ public static class CsvFilamentReader
                 ColorName = Get("Color Name"),
                 ColorHex = Get("Color Hex"),
                 DiameterMm = ParseDouble(Get("Diameter (mm)")),
-                TrackingMode = Get("Tracking Mode"),
                 TotalWeightG = ParseDouble(Get("Total Weight (g)")),
                 RemainingWeightG = ParseDouble(Get("Remaining Weight (g)")),
                 UsedWeightG = ParseDouble(Get("Used Weight (g)")),

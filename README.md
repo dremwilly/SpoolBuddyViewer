@@ -1,4 +1,5 @@
-# SpoolBuddy Viewer
+# SpoolBuddy Viewer V2.0
+
 
 
 **Sprache / Language:** [Deutsch](#deutsch) | [English](#english)
@@ -9,7 +10,7 @@
 
 Windows-Viewer (WPF, .NET 10) für die CSV-Exporte der [MacOS & iOS SpoolBuddy APP](https://spoolbuddy.app/)
 
-Rein lesend, die CSV wird nie verändert. 
+Importiert von SpoolBuddy APP Version 1.x und **2.x.** Rein lesend, die CSV wird nicht verändert.
 
 Vielen Dank an **Sallar** für die tolle und nützliche App.
 
@@ -110,7 +111,7 @@ Fehlt ein Text in einer Übersetzung, wird automatisch der englische verwendet.
 
 Windows viewer (WPF, .NET 10) for the CSV exports of the [macOS & iOS SpoolBuddy app](https://spoolbuddy.app/).
 
-Read-only: the CSV file is never changed.
+Import from SpoolBuddy APP Version 1.x and 2.x. Read-only: the CSV file will not changed.
 
 Many thanks to **Sallar** for this great and useful app.
 

@@ -18,7 +18,7 @@
             <TextBlock Text="{loc:Loc AppTitle}" FontSize="20" FontWeight="SemiBold" />
             <TextBlock Text="{loc:Loc AboutSubtitle}" Foreground="#555" Margin="0,2,0,0" />
             <TextBlock x:Name="VersionText" Foreground="#555" Margin="0,2,0,0" />
-            <TextBlock Text="{loc:Loc AboutAuthor}" Foreground="#555" Margin="0,2,0,0" />
+            <TextBlock Text="{loc:Loc AboutAuthor}" Foreground="#555" />
 
             <!-- Free text: edit "AboutText" in Resources\Strings.resx (and its translations). -->
             <TextBlock Text="{loc:Loc AboutText1}" TextWrapping="Wrap" Margin="0,14,0,0" />

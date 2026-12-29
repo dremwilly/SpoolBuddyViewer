@@ -204,9 +204,6 @@
   <data name="FieldDiameter" xml:space="preserve">
     <value>Diameter</value>
   </data>
-  <data name="FieldTrackingMode" xml:space="preserve">
-    <value>Tracking mode</value>
-  </data>
   <data name="FieldTotalWeight" xml:space="preserve">
     <value>Total weight</value>
   </data>
@@ -311,7 +308,7 @@ could not be read:
     <value>Version {0}</value>
   </data>
   <data name="AboutText1" xml:space="preserve">
-    <value>Shows and searches the filament data exported from the SpoolBuddy iOS app. This viewer only reads the export file and never changes it.
+    <value>Shows and searches the filament data exported from the SpoolBuddy iOS app. This viewer only reads the export file and never changes it. (Tested with SpoolBuddy Version1.x and 2.0)
 
 You can also export your own Excel data in CSV format using the Spool Buddy data layout, to use this tool as an “end-user” view of your Excel filament inventory.</value>
   </data>

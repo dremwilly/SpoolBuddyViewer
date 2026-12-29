@@ -96,7 +96,7 @@
         <Border DockPanel.Dock="Top" BorderBrush="#DDD" BorderThickness="0,0,0,1" Padding="8,8">
             <StackPanel Orientation="Horizontal">
                 <TextBlock Text="{loc:Loc Material}" VerticalAlignment="Center" Margin="0,0,6,0" />
-                <ComboBox Width="140" ItemsSource="{Binding Materials}" SelectedItem="{Binding SelectedMaterial}"
+                <ComboBox Width="165" ItemsSource="{Binding Materials}" SelectedItem="{Binding SelectedMaterial}"
                           DisplayMemberPath="Display" />
 
                 <TextBlock Text="{loc:Loc Color}" VerticalAlignment="Center" Margin="18,0,6,0" />
@@ -319,14 +319,6 @@
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Style="{StaticResource DetailLabel}" Text="{loc:Loc FieldActiveSpoolCount}" />
                                 <TextBox Grid.Column="1" Style="{StaticResource DetailValue}" Text="{Binding ActiveSpoolCount}" />
-                            </Grid>
-                            <Grid Style="{StaticResource DetailRow}">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="Auto" SharedSizeGroup="Label" />
-                                    <ColumnDefinition Width="*" />
-                                </Grid.ColumnDefinitions>
-                                <TextBlock Style="{StaticResource DetailLabel}" Text="{loc:Loc FieldTrackingMode}" />
-                                <TextBox Grid.Column="1" Style="{StaticResource DetailValue}" Text="{Binding TrackingMode}" />
                             </Grid>
                             <TextBlock Style="{StaticResource SectionHeader}" Text="{loc:Loc SectionMore}" />
                             <Grid Style="{StaticResource DetailRow}">

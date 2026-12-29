@@ -11,7 +11,6 @@ public sealed class Filament
     public string ColorName { get; init; } = "";
     public string ColorHex { get; init; } = "";
     public double? DiameterMm { get; init; }
-    public string TrackingMode { get; init; } = "";
     public double? TotalWeightG { get; init; }
     public double? RemainingWeightG { get; init; }
     public double? UsedWeightG { get; init; }

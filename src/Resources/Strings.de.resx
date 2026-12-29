@@ -204,9 +204,6 @@
   <data name="FieldDiameter" xml:space="preserve">
     <value>Durchmesser</value>
   </data>
-  <data name="FieldTrackingMode" xml:space="preserve">
-    <value>Erfassungsart</value>
-  </data>
   <data name="FieldTotalWeight" xml:space="preserve">
     <value>Gesamtgewicht</value>
   </data>
@@ -311,7 +308,7 @@ konnte nicht gelesen werden:
     <value>Version {0}</value>
   </data>
   <data name="AboutText1" xml:space="preserve">
-    <value>Einfacher Viewer für die Filamentdaten, welche aus der iOS-App SpoolBuddy exportiert wurden. Der Viewer liest die Exportdatei nur ein. Ein Ändern ist nicht möglich.
+    <value>Einfacher Viewer für die Filamentdaten, welche aus der iOS-App SpoolBuddy exportiert wurden. Der Viewer liest die Exportdatei nur ein.  Ein Ändern ist nicht möglich.(Getestet mit SpoolBuddy Version1.x und 2.0)
 
 Sie können auch Ihre eigenen Excel-Daten im CSV-Format exportieren und dabei das Spool-Buddy-Format verwenden, um dieses Tool als „Endbenutzer“-Ansicht für Ihren Excel-Filamentbestand zu nutzen.</value>
   </data>
