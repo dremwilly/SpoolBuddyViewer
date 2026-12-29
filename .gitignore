@@ -4,3 +4,4 @@ obj/
 *.user
 *.suo
 SampleData/
+Release_Backup/
